@@ -1,0 +1,13 @@
+{
+  "base_url": "https://www.saucedemo.com",
+  "users": {
+    "standard": "standard_user",
+    "locked_out": "locked_out_user",
+    "problem": "problem_user"
+  },
+  "checkout_customer": {
+    "first_name": "Muthu",
+    "last_name": "Tester",
+    "postal_code": "641001"
+  }
+}
